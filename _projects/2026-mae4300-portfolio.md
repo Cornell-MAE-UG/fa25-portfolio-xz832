@@ -34,9 +34,7 @@ On an individual level,
 
 On an organizational level, 
 
-On a systematic level, encouraging and urging for more transparency for the aviation industry towards both the pilots and the general public, 
-
-transparency, stricter and more unambiguous regulations
+On a systematic level, two main things come to mind. First, encouraging and urging for more transparency of the aviation industry towards both the pilots and the general public, such that mistakes are more thoroughly examined, and potential hazards could be caught sooner. Second, the FAA should enforce stricter and more unambiguous regulations to ensure that no necessary checks to certifications can be omitted, intentionally or by accident. There should be rules surrounding who should be allowed to undertake the examination and certification process, even for long-standing aviation companies and long-time partners.
 
 Conclusion
 
