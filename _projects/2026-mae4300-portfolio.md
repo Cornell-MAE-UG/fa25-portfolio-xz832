@@ -38,14 +38,7 @@ On a systematic level, two main things come to mind. First, encouraging and urgi
 
 ### Conclusion
 
-
-
-compile all your worksheet writeups from Week 7 to 9, together with the contents in Luegenbiehl+Framework+Steps+9+and+10.pdf, and all other course topics that you would like to and integrate them into a coherent essay. If I think about it as an academic article, I might structure it with the sections of:
-Ethical issues identified, scope of your ethical analysis, and corresponding evidence
-Assumptions and definition clarification (value-laden terminology)
-Ethical analysis based on narrowed scope, evidence, and assumptions/definitions
-Constraints and solutions for addressing the issues 
-Conclusion
+Engineering ethics in the Boeing 737 MAX Incident is a complex issue to be evaluated from a multifaceted perspective. Although it may be difficult to draw one solid conclusion about the responsibility and justice in the aftermath, there are certainly improvements that can be made to ensure such a tragedy does not occur again.
 
 [Worksheets from Week 7 to 9.pdf]({{ "/assets/Worksheet from Week 7 to 9.pdf" | relative_url }})
 
