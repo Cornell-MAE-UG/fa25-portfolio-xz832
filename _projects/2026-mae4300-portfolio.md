@@ -23,4 +23,5 @@ Ethical analysis based on narrowed scope, evidence, and assumptions/definitions
 Constraints and solutions for addressing the issues 
 Conclusion
 
-assets/Worksheet from Week 7 to 9.pdf
+[Worksheets from Week 7 to 9.pdf]({{ "/assets/Worksheet from Week 7 to 9.pdf" | relative_url }})
+
