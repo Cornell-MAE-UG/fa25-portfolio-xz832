@@ -14,6 +14,10 @@ Engineering ethics is the study of the moral principles and values that apply to
 Ethical Issues and Scope
 
 
+Assumptions for Missing Facts
+When evaluating ethical problems, there often exists vacuums in which not enough information is given or known to draw a comprehensive conclusion. For example, in the Boeing 737 MAX Incident, we are unable to determine how diligently the designated FAA representatives who worked at Boeing went through the certification process. A reasonable assumption that I had made was that given the employees were paid and supervised by Boeing, they would be not only closely connected to company culture, but also highly affected by the tight timeline that Boeing was operating under. It would then be reasonable to assume that they were more lenient with their examination of the MCAS, perhaps cutting corners to push the product to the market quicker. If they did identify the problem and had notified higher authorities, it would be reasonable to assume that they were dismissed.
+Another assumption to make in regards to this case is the fact surrounding the FAA. After the first Lion's accident, we have no information regarding what the FAA investigations proceeded with. There exists questions surrounding why no action was taken to mitigate another crash of similar nature, or why the MCAS was not flagged as a potentially problematic component of the MAX. 
+
 
 One way (but not the only way) is:
 compile all your worksheet writeups from Week 7 to 9, together with the contents in Luegenbiehl+Framework+Steps+9+and+10.pdf, and all other course topics that you would like to and integrate them into a coherent essay. If I think about it as an academic article, I might structure it with the sections of:
