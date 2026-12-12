@@ -26,11 +26,11 @@ Another assumption to make in regards to this case is the fact surrounding the F
 
 ### Constraints and Solutions
 
-It is difficult to find an absolute justice and distribution of responsibility in reality as there exists many layers of nuance and blind spots. These make it difficult to attribute responsibility 
+It is difficult to find an absolute justice and distribution of responsibility in reality as there exists many layers of nuance and blind spots. 
 
 How could the ethical problems discussed above be prevented?
 
-On an individual level, 
+On an individual level, each engineer should take full responsibility for their work and designs. There should be no assumption that mistakes would be caught further down the line in the workflow, and each employee should be self-sufficient in double-checking the safety and liabilities in their work.
 
 On an organizational level, Boeing could reevaluate their company culture, especially in regards to balancing engineering quality, as well as the emphasis on market competition. Moreover, there should be more care and a clearly documented or monitored process for any feedback proposed by the staff on various administrative levels, including the engineers and test pilots.
 
