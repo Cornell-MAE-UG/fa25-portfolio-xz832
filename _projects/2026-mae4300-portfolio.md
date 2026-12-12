@@ -26,7 +26,7 @@ Another assumption to make in regards to this case is the fact surrounding the F
 
 ### Constraints and Solutions
 
-It is difficult to find an absolute justice and distribution of responsibility in reality as there exists many layers of nuance and blind spots. 
+It is difficult to find an absolute justice and distribution of responsibility in reality as there exists many layers of nuance and blind spots. Real-world constraints often limit individual agency and complicate ethical decision-making. According to the Luegenbiehl Framework, there are some factors to be considered. For example, employees working under Boeing may be worried about their job security if they were to speak up about a mistake, or even fear a higher authority catching a design mistake in case of demotion. As a result, they would be willing to turn a blind eye and put engineering ethics at a lower priority. Moreover, market pressure played a big role in accelerating workflow deadlines and festering a culture that prioritized speed over quality. If Boeing had not introduced the 737 MAX at its critical time, they may have fallen out of favor with investors completely.
 
 How could the ethical problems discussed above be prevented?
 
