@@ -15,8 +15,15 @@ Engineering ethics is the study of the moral principles and values that apply to
 
 ### Ethical Issues and Scope
 
+1. Boeing Engineers
 
+The engineers had not fully ensured the feasibility and performance of the MCAS software that they had designed. The assumption that it would work due to modifications for a different model of a Boeing plane led to oversight and carelessness is a responsibility the engineers should bear, standing as the most important and direct interface with any engineering projects.
 
+2. FAA Regulations
+
+Boeing was not regulated sufficiently from the FAA due to long term company-regulator relationships, resulting in misplaced trust in the company to carry out safety checks themselves. The regulators' work and code of safety from the FAA itself should not be replaceable by representatives working for the company's profit. There would be a significant conflict of interest, would essentially removes a guard for safety, and it is also difficult to ensure correct procedures and transparency in examination.
+
+3. 
 
 ### Assumptions for Missing Facts
 
