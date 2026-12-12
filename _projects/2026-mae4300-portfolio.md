@@ -2,7 +2,7 @@
 layout: project
 title: Engineers and Society Portfolio Project
 description: A Holistic Analysis of the Boeing 737 MAX Incident
-image: /assets/images/heat_transfer_port_icon.png
+image: /assets/images/Screenshot 2026-12-11 230537.png
 ---
 
 A Holistic Analysis of the Boeing 737 MAX Incident
