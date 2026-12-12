@@ -26,13 +26,13 @@ Another assumption to make in regards to this case is the fact surrounding the F
 
 ### Constraints and Solutions
 
-It is difficult to find an absolute justice and distribution of responsibility in reality as there exists many layers of nuance and blind spots. These make it difficult to pinpoint 
+It is difficult to find an absolute justice and distribution of responsibility in reality as there exists many layers of nuance and blind spots. These make it difficult to attribute responsibility 
 
 How could the ethical problems discussed above be prevented?
 
 On an individual level, 
 
-On an organizational level, Boeing could reevaluate 
+On an organizational level, Boeing could reevaluate their company culture, especially in regards to balancing engineering quality, as well as the emphasis on market competition. Moreover, there should be more care and a clearly documented or monitored process for any feedback proposed by the staff on various administrative levels, including the engineers and test pilots.
 
 On a systematic level, two main things come to mind. First, encouraging and urging for more transparency of the aviation industry towards both the pilots and the general public, such that mistakes are more thoroughly examined, and potential hazards could be caught sooner. Second, the FAA should enforce stricter and more unambiguous regulations to ensure that no necessary checks to certifications can be omitted, intentionally or by accident. There should be rules surrounding who should be allowed to undertake the examination and certification process, even for long-standing aviation companies and long-time partners.
 
