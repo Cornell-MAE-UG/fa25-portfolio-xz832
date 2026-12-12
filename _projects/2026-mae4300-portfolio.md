@@ -23,7 +23,9 @@ The engineers had not fully ensured the feasibility and performance of the MCAS 
 
 Boeing was not regulated sufficiently from the FAA due to long term company-regulator relationships, resulting in misplaced trust in the company to carry out safety checks themselves. The regulators' work and code of safety from the FAA itself should not be replaceable by representatives working for the company's profit. There would be a significant conflict of interest, would essentially removes a guard for safety, and it is also difficult to ensure correct procedures and transparency in examination.
 
-3. 
+3. Company Culture
+
+Due to the pressure of market competition, the Boeing 737 MAX had to be introduced to investors as soon as possible. As a result, the design of the Boeing 737 MAX was fast paced and had deadlines that were much more rushed. This becomes a significant contributor to the ethical problem at hand, as the CEO, trickling down to the managers and supervisors, passed on this pressure to the employees. Safety inspections and design decisions were all informed by this culture in mind, which led to many of the oversights that caused the MCAS to fail.
 
 ### Assumptions for Missing Facts
 
