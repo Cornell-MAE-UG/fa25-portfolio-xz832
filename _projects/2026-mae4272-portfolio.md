@@ -19,4 +19,4 @@ image: /assets/images/Screenshot 2026-12-11 230537.png
 
 Aim for 2–4 concise paragraphs plus 1–3 informative graphics.
 
-[MAE4272 Blade Design Final Report.pdf]({{ "/assets/Worksheet from Week 7 to 9.pdf" | relative_url }})
+[MAE4272 Blade Design Final Report.pdf]({{ "/assets/MAE4272_Group143_Final_Report.pdf" | relative_url }})
