@@ -13,7 +13,13 @@ A wind turbine blade was designed to maximize the production of mechanical shaft
 
 #### Design process
 
+The selected cross sectional blade geometry was the cambered SG6043 airfoil to promote favorable lift-to-drag performance at smallscale turbine Reynolds numbers, Re = ρWc/µ, where W is relative velocity, c is local chord, and ρ and µ are air density and dynamic viscosity. Additional taper and pitch selection was investigated by maximizing the positive tangential force coefficient over 2◦–14◦ incidence. It also must have retained 95% of the local maximum lift-to-drag ratio.
+
 ![Free Body Diagram of Blade]({{ "/assets/images/fbd.png" | relative_url }}){: .inline-image-l}
+
+The twist compensates for changes in inflow direction, while the taper reduces the outboard chord where relative velocity and torque moment arm increases. This balances useful loading with material mass and bending forces. 
+
+A nominal 0.75 mm trailing-edge thickness for printing above the 0.635 mm minimum used in the geometry audit. This sacrifices exact agreement with the original polar geometry.
 
 #### Testing summary: How the blades were tested and what data you analyzed
 
