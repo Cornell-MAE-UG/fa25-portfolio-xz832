@@ -17,6 +17,8 @@ The selected cross sectional blade geometry was the cambered SG6043 airfoil to p
 
 ![Free Body Diagram of Blade]({{ "/assets/images/fbd.png" | relative_url }}){: .inline-image-l}
 
+
+
 The twist compensates for changes in inflow direction, while the taper reduces the outboard chord where relative velocity and torque moment arm increases. This balances useful loading with material mass and bending forces. 
 
 A nominal 0.75 mm trailing-edge thickness for printing above the 0.635 mm minimum used in the geometry audit. This sacrifices exact agreement with the original polar geometry.
@@ -28,6 +30,9 @@ The blade was tested in a wind tunnel at 7, 8 and 9 Hz fan frequency. Three blad
 ![power rpm graph]({{ "/assets/images/power rpm graph.png" | relative_url }}){: .inline-image-l}
 
 ![mechanical power comparison]({{ "/assets/images/mechanical power comparison.png" | relative_url }}){: .inline-image-l}
+
+
+
 
 #### Your contribution: Briefly describe what you worked on
 
