@@ -31,6 +31,6 @@ The blade was tested in a wind tunnel at 7, 8 and 9 Hz fan frequency. Three blad
 
 #### My contribution
 
-I was in charge of the 
+I was in charge of the analysis of the modelled blade with the CAD model, in which we checked whether the blade fits within design and experimental constraints. I double-checked the geometric constraints of blade span and downstream axial extent for the CAD model, as well as calculated the maximum bending stress generated within the blades to make sure it is below the maximum bending stress of the material. Additionally, I checked whether the maximum predicted torque of the turbine blades would exceed the limit of the torque brake being used for our test experimental set up.
 
 [MAE4272 Blade Design Final Report.pdf]({{ "/assets/MAE4272_Group143_Final_Report.pdf" | relative_url }})
