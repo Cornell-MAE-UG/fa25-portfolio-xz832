@@ -20,6 +20,8 @@ image: /assets/images/blade irl.png
 Aim for 2–4 concise paragraphs plus 1–3 informative graphics.
 
 ![power rpm graph]({{ "/assets/images/power rpm graph.png" | relative_url }}){: .inline-image-l}
+
+
 ![mechanical power comparison]({{ "/assets/images/mechanical power comparison.png" | relative_url }}){: .inline-image-l}
 
 [MAE4272 Blade Design Final Report.pdf]({{ "/assets/MAE4272_Group143_Final_Report.pdf" | relative_url }})
