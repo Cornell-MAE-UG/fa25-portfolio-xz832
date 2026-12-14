@@ -21,11 +21,11 @@ A wind turbine blade was designed to maximize the production of mechanical shaft
 
 #### Figures: Plots, CAD image, and photos
 
-Aim for 2–4 concise paragraphs plus 1–3 informative graphics.
-
 ![power rpm graph]({{ "/assets/images/power rpm graph.png" | relative_url }}){: .inline-image-l}
 
-
 ![mechanical power comparison]({{ "/assets/images/mechanical power comparison.png" | relative_url }}){: .inline-image-l}
+
+
+Aim for 2–4 concise paragraphs plus 1–3 informative graphics.
 
 [MAE4272 Blade Design Final Report.pdf]({{ "/assets/MAE4272_Group143_Final_Report.pdf" | relative_url }})
