@@ -27,9 +27,9 @@ A nominal 0.75 mm trailing-edge thickness for printing above the 0.635 mm minimu
 
 #### Figures: Plots, CAD image, and photos
 
-![power rpm graph]({{ "/assets/images/power rpm graph.png" | relative_url }}){: .inline-image-l}
+![power rpm graph]({{ "/assets/images/power rpm graph.png" | relative_url }})
 
-![mechanical power comparison]({{ "/assets/images/mechanical power comparison.png" | relative_url }}){: .inline-image-l}
+![mechanical power comparison]({{ "/assets/images/mechanical power comparison.png" | relative_url }})
 
 
 Aim for 2–4 concise paragraphs plus 1–3 informative graphics.
