@@ -5,17 +5,17 @@ description: Wind turbine blade design project
 image: /assets/images/blade irl.png
 ---
 
-# MAE4272 Wind Turbine Blade Design Project
+## MAE4272 Wind Turbine Blade Design Project
 
-### Project overview: What you were asked to design and why
+#### Project overview: What you were asked to design and why
 
-### Design process: Key decisions, iterations, or modeling steps your team performed
+#### Design process: Key decisions, iterations, or modeling steps your team performed
 
-### Testing summary: How the blades were tested and what data you analyzed
+#### Testing summary: How the blades were tested and what data you analyzed
 
-### Your contribution: Briefly describe what you worked on
+#### Your contribution: Briefly describe what you worked on
 
-### Figures: Plots, CAD image, and photos
+#### Figures: Plots, CAD image, and photos
 
 Aim for 2–4 concise paragraphs plus 1–3 informative graphics.
 
