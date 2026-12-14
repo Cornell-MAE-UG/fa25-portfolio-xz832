@@ -2,7 +2,7 @@
 layout: project
 title: Fluids and Heat Transfer Laboratory Portfolio Project
 description: Wind turbine blade design project
-image: /assets/images/Screenshot 2026-12-11 230537.png
+image: /assets/images/blade irl.png
 ---
 
 # MAE4272 Wind Turbine Blade Design Project
