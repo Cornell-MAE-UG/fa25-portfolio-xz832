@@ -17,22 +17,17 @@ The selected cross sectional blade geometry was the cambered SG6043 airfoil to p
 
 ![Free Body Diagram of Blade]({{ "/assets/images/fbd.png" | relative_url }}){: .inline-image-l}
 
-
-
 The twist compensates for changes in inflow direction, while the taper reduces the outboard chord where relative velocity and torque moment arm increases. This balances useful loading with material mass and bending forces. 
 
 A nominal 0.75 mm trailing-edge thickness for printing above the 0.635 mm minimum used in the geometry audit. This sacrifices exact agreement with the original polar geometry.
 
 #### Testing summary
 
-The blade was tested in a wind tunnel at 7, 8 and 9 Hz fan frequency. Three blades were mounted on a hub connected to a torque brake to measure the torque taken to fully stop the turbine, which through data processing gives the mechanical power output of the turbine at each frequency. Starting from 0 V, brake voltage was increased in 0.5 V increments, and reduced to 0.1 V increments near the peak-power and stopping regions to improve the sampling resolution and sweep profile. Each data point was recorded once rotational rate and power readings stabilized. The blade was evaluated on the power output generated. To obtain this metric, recorded torque was converted from oz-in to N·m using 0.00706155 N·m/(oz-in). Mechanical power was retained after cross-checking P = TΩ with Ω = 2πn/60 (n in RPM).
-
 ![power rpm graph]({{ "/assets/images/power rpm graph.png" | relative_url }}){: .inline-image-l}
 
-![mechanical power comparison]({{ "/assets/images/mechanical power comparison.png" | relative_url }})
+![mechanical power comparison]({{ "/assets/images/mechanical power comparison.png" | relative_url }}){: .inline-image-l}
 
-
-
+The blade was tested in a wind tunnel at 7, 8 and 9 Hz fan frequency. Three blades were mounted on a hub connected to a torque brake to measure the torque taken to fully stop the turbine, which through data processing gives the mechanical power output of the turbine at each frequency. Starting from 0 V, brake voltage was increased in 0.5 V increments, and reduced to 0.1 V increments near the peak-power and stopping regions to improve the sampling resolution and sweep profile. Each data point was recorded once rotational rate and power readings stabilized. The blade was evaluated on the power output generated. To obtain this metric, recorded torque was converted from oz-in to N·m using 0.00706155 N·m/(oz-in). Mechanical power was retained after cross-checking P = TΩ with Ω = 2πn/60 (n in RPM).
 
 #### My contribution
 
