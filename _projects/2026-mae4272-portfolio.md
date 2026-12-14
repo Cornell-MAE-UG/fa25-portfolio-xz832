@@ -7,7 +7,9 @@ image: /assets/images/blade irl.png
 
 ## MAE4272 Wind Turbine Blade Design Project
 
-#### Project overview: What you were asked to design and why
+#### Project overview
+
+A wind turbine blade was designed to maximize the production of mechanical shaft power at a fixed angular velocity, not to exceed 2000-RPM in a prescribed wind environment. A minimum factor of safety of 1.5 is enforced. A modified SG6043 airfoil, with variable pitch and chord, was implemented across 20 radial stations along the blade span. The Blade element momentum (BEM) and quasi-static structural models guided the design to uphold the constraints of a 6-in span and 2-in downstream axial extent.
 
 #### Design process: Key decisions, iterations, or modeling steps your team performed
 
