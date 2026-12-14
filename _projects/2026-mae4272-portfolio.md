@@ -17,6 +17,6 @@ image: /assets/images/Screenshot 2026-12-11 230537.png
 
 ### Figures: Plots, CAD image, and photos
 
-
-
 Aim for 2–4 concise paragraphs plus 1–3 informative graphics.
+
+[MAE4272 Blade Design Final Report.pdf]({{ "/assets/Worksheet from Week 7 to 9.pdf" | relative_url }})
