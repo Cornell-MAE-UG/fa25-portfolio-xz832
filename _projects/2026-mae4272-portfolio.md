@@ -29,15 +29,13 @@ The blade was tested in a wind tunnel at 7, 8 and 9 Hz fan frequency. Three blad
 
 ![power rpm graph]({{ "/assets/images/power rpm graph.png" | relative_url }}){: .inline-image-l}
 
-![mechanical power comparison]({{ "/assets/images/mechanical power comparison.png" | relative_url }}){: .inline-image-l}
+![mechanical power comparison]({{ "/assets/images/mechanical power comparison.png" | relative_url }})
 
 
 
 
-#### Your contribution: Briefly describe what you worked on
+#### My contribution
 
-#### Figures: Plots, CAD image, and photos
-
-Aim for 2–4 concise paragraphs plus 1–3 informative graphics.
+I was in charge of the 
 
 [MAE4272 Blade Design Final Report.pdf]({{ "/assets/MAE4272_Group143_Final_Report.pdf" | relative_url }})
